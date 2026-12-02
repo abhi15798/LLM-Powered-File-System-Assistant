@@ -1,0 +1,16 @@
+Ananya Rao
+QA Automation Engineer
+ananya.rao@example.com | +91-98100-00008 | Mumbai, India
+
+SUMMARY
+QA engineer with 4 years of experience in test automation for web applications.
+
+SKILLS
+Selenium, Java, TestNG, Cucumber, Postman, JIRA, SQL
+
+EXPERIENCE
+QA Automation Engineer, ShopEase (2022-Present): Built a Selenium and Java framework covering 400+ regression tests.
+QA Analyst, AppVerify (2020-2022): Wrote manual and API test cases using Postman.
+
+EDUCATION
+B.E. Electronics, Mumbai University (2016-2020)

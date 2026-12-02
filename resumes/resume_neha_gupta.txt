@@ -1,0 +1,16 @@
+Neha Gupta
+Integration Developer
+neha.gupta@example.com | +91-98100-00006 | Bangalore, India
+
+SUMMARY
+Integration developer with 4 years of experience building MuleSoft APIs. Currently learning Python to move into backend roles.
+
+SKILLS
+MuleSoft, DataWeave, Java, REST, SOAP, RAML, Postman, Git. Learning: Python, FastAPI.
+
+EXPERIENCE
+Integration Developer, ConnectWorks (2022-Present): Built Mule 4 APIs and DataWeave transformations for retail clients.
+Associate Developer, SysLink (2020-2022): Developed SOAP and REST integrations in Java.
+
+EDUCATION
+B.Tech Computer Science, VTU (2016-2020)
